@@ -12,6 +12,10 @@ body {
   font-family: "Be Vietnam Pro", sans-serif;
 }
 
+.about-main h2 {
+  text-align: center;
+}
+
 /* ===== HEADER ===== */
 header {
   background: #222;
@@ -61,9 +65,10 @@ section {
   background: #eee;
   padding: 12px 20px;
   border-radius: 8px;
-  display: inline-block;
-  margin: auto;
+  display: block;
   font-weight: 500;
+  width: fit-content;
+  margin: 0 auto;
 }
 
 .contact-info a {
